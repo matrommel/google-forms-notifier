@@ -1,0 +1,29 @@
+{
+  "timeZone": "Europe/Berlin",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/forms.currentonly",
+    "https://www.googleapis.com/auth/forms",
+    "https://www.googleapis.com/auth/script.scriptapp",
+    "https://www.googleapis.com/auth/script.container.ui",
+    "https://www.googleapis.com/auth/mail.send"
+  ],
+  "addOns": {
+    "common": {
+      "name": "Produkt-Notifier",
+      "logoUrl": "https://ssl.gstatic.com/docs/script/images/logo.png",
+      "useLocaleFromApp": true,
+      "homepageTrigger": {
+        "runFunction": "showHomepage",
+        "enabled": true
+      }
+    },
+    "forms": {
+      "homepageTrigger": {
+        "runFunction": "showHomepage",
+        "enabled": true
+      }
+    }
+  }
+}
